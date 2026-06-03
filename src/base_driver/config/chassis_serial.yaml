@@ -1,0 +1,9 @@
+chassis_serial_node:
+  ros__parameters:
+    port: /dev/ttyUSB0
+    baud_rate: 115200
+    cmd_vel_topic: /cmd_vel
+    send_rate_hz: 20.0
+    command_timeout_sec: 0.5
+    startup_zero_frames: 5
+    shutdown_zero_frames: 5

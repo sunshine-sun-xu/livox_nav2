@@ -1,0 +1,8 @@
+digraph G {
+"map" -> "lidar"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"lidar" -> "body"[label=" Broadcaster: default_authority\nAverage rate: 10.218\nBuffer length: 4.6\nMost recent transform: 1778828258.266957\nOldest transform: 1778828253.667086\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1778828258.706525"[ shape=plaintext ] ;
+}->"map";
+}
