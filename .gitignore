@@ -9,3 +9,23 @@ __pycache__/
 .idea/
 
 *.swp
+
+# ROS2 bag files
+*.bag
+*.db3
+
+# Point cloud data
+*.pcd
+*.ply
+
+# Colcon metadata
+.colcon/
+
+# FAST-LIO generated data
+Log/
+PCD/
+*.pcd
+
+# ROS2 bags
+*.bag
+*.db3
